@@ -1,0 +1,89 @@
+# ==========================================
+# PYTHON PORT SCANNER - GITIGNORE
+# ==========================================
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+test-results/
+
+# Type checking and linting
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Generated scan reports
+output/txt/*
+output/csv/*
+output/json/*
+
+# Preserve output directories
+!output/txt/.gitkeep
+!output/csv/.gitkeep
+!output/json/.gitkeep
+
+# Local scan history
+data/scan_history.json
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Debugging
+debug.log
+*.stackdump
+
+# Backup files
+*.old
+*.orig
+
+# ==========================================
+# END OF GITIGNORE
+# ==========================================
